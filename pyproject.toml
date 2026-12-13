@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-eval-core"
+version = "1.0.0"
+description = "Deterministic agent trajectory checks for CI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+agent-eval-core = "agent_eval_core.cli:main"
+
+[tool.setuptools]
+packages = ["agent_eval_core"]
+
+[tool.setuptools.package-data]
+agent_eval_core = ["*.json"]

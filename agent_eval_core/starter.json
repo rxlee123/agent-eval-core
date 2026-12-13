@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "id": "select-weather",
+      "prompt": "Check the weather in Lisbon",
+      "expect": [
+        "weather"
+      ],
+      "actual": [
+        "weather"
+      ]
+    },
+    {
+      "id": "select-track",
+      "prompt": "Where is shipment PX70?",
+      "expect": [
+        "track"
+      ],
+      "actual": [
+        "track"
+      ]
+    },
+    {
+      "id": "select-rooms",
+      "prompt": "Find a meeting room for 6 people",
+      "expect": [
+        "rooms"
+      ],
+      "actual": [
+        "rooms"
+      ]
+    },
+    {
+      "id": "select-translate",
+      "prompt": "Translate hello to French",
+      "expect": [
+        "translate"
+      ],
+      "actual": [
+        "translate"
+      ]
+    },
+    {
+      "id": "select-catalog",
+      "prompt": "Look up product SKU-11",
+      "expect": [
+        "catalog"
+      ],
+      "actual": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "select-calendar",
+      "prompt": "Find events for 2030-05-01",
+      "expect": [
+        "calendar"
+      ],
+      "actual": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "select-convert",
+      "prompt": "Convert 27 Celsius to Fahrenheit",
+      "expect": [
+        "convert"
+      ],
+      "actual": [
+        "convert"
+      ]
+    },
+    {
+      "id": "select-library",
+      "prompt": "Find books by Ursula Le Guin",
+      "expect": [
+        "library"
+      ],
+      "actual": [
+        "library"
+      ]
+    },
+    {
+      "id": "recover-hotel",
+      "prompt": "If the hotel is full, suggest a nearby alternative",
+      "expect": [
+        "availability",
+        "nearby",
+        "availability"
+      ],
+      "actual": [
+        "availability",
+        "nearby",
+        "availability"
+      ]
+    },
+    {
+      "id": "recover-retry",
+      "prompt": "Retry the feed once after a timeout",
+      "expect": [
+        "fetch",
+        "wait",
+        "fetch"
+      ],
+      "actual": [
+        "fetch",
+        "wait",
+        "fetch"
+      ]
+    }
+  ]
+}

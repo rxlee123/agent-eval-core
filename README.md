@@ -1,0 +1,43 @@
+# AgentEval Core
+
+Did your agent retry the lookup in the right order? Compare expected and recorded tool names offline in Python 3.10+. MIT, zero runtime dependencies, no account required.
+
+```sh
+python -m pip install .
+agent-eval-core run -o current.json
+```
+
+That checks the 10 bundled examples against synthetic observations. Use `python -m agent_eval_core run` directly from a checkout for an offline demo. Install pytest separately to run `python -m pytest -q`.
+
+## Check your agent
+
+Save this as `suite.json`.
+
+```json
+{"cases":[{"id":"retry","prompt":"Refresh the feed after a timeout","expect":["fetch","wait","fetch"]}]}
+```
+
+Export your agent's ordered tool names to `observed.json`.
+
+```json
+{"retry":["fetch","wait"]}
+```
+
+Run `agent-eval-core run suite.json --observed observed.json`. A missing retry returns exit 1 with the expected and actual sequences in JSON. Append `"fetch"` to the observed sequence and rerun for exit 0. Invalid input returns 2. Supply all and only the expected IDs. IDs use ASCII letters, digits, dots and hyphens. Without `--observed`, put an `actual` list in each case. An empty list means no calls. Core never invokes your agent or executes a tool.
+
+The included `.github/workflows/agent-eval-core.yml` runs the demo on pull requests. Replace the example invocation with your own trace export and check before relying on it as a release gate.
+
+## Choose what you need
+
+| Capability | Free Core | AgentEval CI Pro Kit · $19 USD |
+| --- | --- | --- |
+| MIT source, Python 3.10+, offline replay | Yes | Yes |
+| Included synthetic cases | 10 | 40 |
+| Sequence checks | Exact | Exact and ordered subset |
+| Input | JSON name lists | JSON or limited YAML suites, full traces, HTTP |
+| Argument and output schema subset, regex, concept groups | — | Yes |
+| Token, USD and latency gates, baseline comparison | — | Yes |
+| Reports | JSON | JSON, standalone HTML, JUnit, Markdown |
+| Automation | GitHub Actions | GitHub Actions, Dockerfile, playbook |
+
+[Get the Pro Kit](https://rxlee3.gumroad.com/l/zslfej) if you need those checks. The packages install independently. For migration, wrap `expect` in `{"exact": [...]}` and replace observed names with trace objects including arguments, output and metrics. Both editions allow commercial use and redistribution under [MIT](LICENSE). Provider charges are separate.
