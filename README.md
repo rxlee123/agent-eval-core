@@ -41,3 +41,14 @@ The included `.github/workflows/agent-eval-core.yml` runs the demo on pull reque
 | Automation | GitHub Actions | GitHub Actions, Dockerfile, playbook |
 
 [Get the Pro Kit](https://rxlee3.gumroad.com/l/zslfej) if you need those checks. The packages install independently. For migration, wrap `expect` in `{"exact": [...]}` and replace observed names with trace objects including arguments, output and metrics. Both editions allow commercial use and redistribution under [MIT](LICENSE). Provider charges are separate.
+
+## Related tools
+
+Other MIT cores:
+
+- [llm-cost-core](https://github.com/rxlee123/llm-cost-core)
+- [mcp-guard-core](https://github.com/rxlee123/mcp-guard-core)
+- [mcp-server-starter-core](https://github.com/rxlee123/mcp-server-starter-core)
+- [rag-eval-core](https://github.com/rxlee123/rag-eval-core)
+
+[Compare all five kits](https://rxlee123.github.io/) or [buy the Complete 5-in-1 Suite Bundle for $39](https://rxlee3.gumroad.com/l/qklfjg).
