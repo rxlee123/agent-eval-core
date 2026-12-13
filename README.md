@@ -2,6 +2,9 @@
 
 Did your agent retry the lookup in the right order? Compare expected and recorded tool names offline in Python 3.10+. MIT, zero runtime dependencies, no account required.
 
+> **GitHub Action (CI)** · `uses: rxlee123/agent-eval-action@v1`<br>
+> [Copy the workflow for baseline and candidate files](https://github.com/rxlee123/agent-eval-action) · [AgentEval Pro Kit · $19](https://rxlee3.gumroad.com/l/zslfej)
+
 ```sh
 python -m pip install .
 agent-eval-core run -o current.json
