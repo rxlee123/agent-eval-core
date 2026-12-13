@@ -45,6 +45,10 @@ The included `.github/workflows/agent-eval-core.yml` runs the demo on pull reque
 
 [Get the Pro Kit](https://rxlee3.gumroad.com/l/zslfej) if you need those checks. The packages install independently. For migration, wrap `expect` in `{"exact": [...]}` and replace observed names with trace objects including arguments, output and metrics. Both editions allow commercial use and redistribution under [MIT](LICENSE). Provider charges are separate.
 
+## Engineering Guide
+
+[Catch a missing retry with an ordered tool trace](docs/guides/agent-eval-ci-regression-gates.md)
+
 ## Related tools
 
 Other MIT cores:
