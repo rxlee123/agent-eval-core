@@ -11,6 +11,11 @@ requires-python = ">=3.10"
 license = {file = "LICENSE"}
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/rxlee123/agent-eval-core"
+Repository = "https://github.com/rxlee123/agent-eval-core"
+Documentation = "https://rxlee123.github.io/"
+
 [project.scripts]
 agent-eval-core = "agent_eval_core.cli:main"
 
