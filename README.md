@@ -32,6 +32,8 @@ The included `.github/workflows/agent-eval-core.yml` runs the demo on pull reque
 
 Before comparing pass rates, use the [Agent Eval Power Calculator](https://gist.github.com/rxlee123/4bc55aa1eb02680cf772154713ea29e0) to estimate how many independent samples each version needs.
 
+Prefer a browser? Try the [AI Agent Eval Sample-Size & CI Cost Planner](https://rxlee123.github.io/tools/agent-eval-suite-planner.html).
+
 ## Choose what you need
 
 | Capability | Free Core | AgentEval CI Pro Kit · $19 USD |
